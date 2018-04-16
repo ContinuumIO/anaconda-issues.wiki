@@ -15,6 +15,7 @@ These features are still newish, so caveat emptor:
 
 3. Activate your new R conda-env and start R!
 
+```
 (root)> activate py36r
 (py36r)> R
 R version 3.4.2 (2017-09-28) -- "Short Summer"
