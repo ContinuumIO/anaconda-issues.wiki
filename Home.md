@@ -1,4 +1,4 @@
-To download Anaconda, visit the [Anaconda download page](https://linkify.me/7XNOp6l).
+To download Anaconda, visit the [Anaconda download page](https://www.anaconda.com/download/).
 
 Please submit Anaconda issues to the [issue tracker](
 https://github.com/ContinuumIO/anaconda-issues/issues) of this repository.
